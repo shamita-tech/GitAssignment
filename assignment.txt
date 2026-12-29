@@ -5,6 +5,7 @@ It helps track changes made to files.
 It allows users to maintain different versions of a project.
 Git also supports collaboration through branches and remote repositories.
 Feature branch contains an additional section.
+ HEAD
 Feature added in pancake_vanilla branch
 
 Project: Simple Calculator
@@ -13,3 +14,7 @@ Operations supported:
 2. Subtraction
 3. Multiplication
 4. Division
+
+This line was added directly on GitHub
+This modification was made locally on Ubuntu.
+ b905e2bf916d3ebe604b890bae18dca7de60665b
