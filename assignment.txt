@@ -1,0 +1,5 @@
+Git Version Control Assignment
+
+Git is a distributed version control system.
+It helps track changes made to files.
+It allows users to maintain different versions of a project.
