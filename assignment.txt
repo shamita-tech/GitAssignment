@@ -4,3 +4,4 @@ Git is a distributed version control system.
 It helps track changes made to files.
 It allows users to maintain different versions of a project.
 Git also supports collaboration through branches and remote repositories.
+Feature branch contains an additional section.
