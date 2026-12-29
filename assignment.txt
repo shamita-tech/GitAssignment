@@ -6,3 +6,4 @@ It allows users to maintain different versions of a project.
 Git also supports collaboration through branches and remote repositories.
 Feature branch contains an additional section.
 This line was added directly on GitHub
+This modification was made locally on Ubuntu.
